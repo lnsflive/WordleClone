@@ -45,7 +45,9 @@ npx playwright install chromium
 npm run test:e2e
 ```
 
-Production builds use the deployment base path:
+Vite uses the same `/games/wordle/` base for development, build and preview. This keeps JavaScript and audio URLs valid when serving the production bundle under its deployed path.
+
+Production commands:
 
 ```sh
 npm run build

@@ -5,7 +5,7 @@
   "version": "0.0.0",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/games/wordle/",
+    "build": "vite build",
     "preview": "vite preview",
     "test": "node --test src/game.test.js",
     "test:e2e": "playwright test"
