@@ -16,7 +16,7 @@ todos:
     status: completed
   - id: publish
     content: "Publish reviewed source, README hero and approved portfolio media"
-    status: in_progress
+    status: completed
 isProject: true
 ---
 
@@ -24,9 +24,15 @@ isProject: true
 
 Apply the Color Match delivery workflow to the existing Vue Wordle project, keeping its gameplay rules and framework.
 
+## Outcome
+
+The refreshed game is deployed from the Node 22 CI bundle at 030bcdb. Ten model tests and ten production-preview browser tests pass. The owner approved all five real-random gameplay captures, which are public in screenshots/ and lead the README. Portfolio commit 9146bce imports all five as WebP, replaces the thumbnail and improves the case study. Its CI and Cloudflare deployment passed. Live checks verified the game at six viewport sizes plus the portfolio thumbnail, image carousel, source link and media assets.
+
+The initial production-preview check exposed a base-path mismatch: a build-only CLI flag did not configure preview. The shared Vite base now governs development, build and preview; unchanged startup assertions pass against production.
+
 ## Current state
 
-2026-12-04, master. The refreshed Vue game passes ten model tests and ten browser tests, including six viewport sizes, physical/on-screen input, win/loss, restart, hard-mode confirmation and reduced motion. Independent review passed after a small-landscape layout fix. Five real-gameplay captures are approved and stored in screenshots/, with desktop and phone views leading the README. Publication uses remote CI builds.
+2026-12-04, master at 030bcdb. Source, approved captures and README hero are pushed. The CI-built game and the five-image portfolio gallery are live and independently checked. All work in this plan is delivered.
 
 ## Contracts
 
