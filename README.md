@@ -2,6 +2,16 @@
 
 Five letters, six guesses. Use the colored tiles to narrow down a random word, with a physical keyboard or the on-screen keys.
 
+<!-- original-version -->
+## Original version
+
+<img src="public/img/ss1.jpg" alt="Original Wordle interface" width="320" />
+
+Earlier screenshots are preserved here; current screenshots remain below.
+
+## Current version
+<!-- /original-version -->
+
 <p align="center">
   <a href="screenshots/02-progress.png"><img src="screenshots/02-progress.png" width="54%" alt="Desktop gameplay after three guesses, with green, yellow and absent-letter feedback"></a>
   <a href="screenshots/04-phone-gameplay.png"><img src="screenshots/04-phone-gameplay.png" width="42%" alt="Phone gameplay with two guesses entered and the on-screen keyboard visible"></a>
