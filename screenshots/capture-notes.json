@@ -1,0 +1,72 @@
+{
+  "captured": "2026-12-04T07:46:15.669Z",
+  "source": "Actual local Vite development game, real random puzzles and clock. Inputs use keyboard and visible UI only. Guesses selected from the public dictionary using visible tile feedback; no solution inspection, seeded random or state injection.",
+  "shots": [
+    {
+      "name": "01-first-guess",
+      "status": "Guess 2 of 6 \u00b7 Type a five-letter word",
+      "captured": "2026-12-04T07:46:01.624Z",
+      "file": "01-first-guess.png",
+      "sha256": "0e95b52ccf679367a473f34342ddae605a2701815b1b34be802d3ae834cd55f1"
+    },
+    {
+      "name": "02-progress",
+      "status": "Guess 4 of 6 \u00b7 Type a five-letter word",
+      "captured": "2026-12-04T07:46:07.171Z",
+      "file": "02-progress.png",
+      "sha256": "85f8bd8a7ffabe39acfe860e127b82d9faed368f8c670602eb1002861a62f700"
+    },
+    {
+      "name": "03-result",
+      "status": "Solved in 4 guesses.",
+      "captured": "2026-12-04T07:46:09.971Z",
+      "file": "03-result.png",
+      "sha256": "73e09f374eb0e7fe366582fe31e15b73648e866e9300df5dff3ed74d67f907f3"
+    },
+    {
+      "name": "04-phone-gameplay",
+      "status": "Guess 3 of 6 \u00b7 Type a five-letter word",
+      "captured": "2026-12-04T07:46:15.536Z",
+      "file": "04-phone-gameplay.png",
+      "sha256": "767e900e5e5be97767e8c68a0482bf07485ea3776411e93fdf52e1fcbe92ea55"
+    },
+    {
+      "name": "05-hard-mode",
+      "status": "\u26a0\ufe0f Real Words only in Hard Mode!",
+      "captured": "2026-12-04T07:46:15.669Z",
+      "file": "05-hard-mode.png",
+      "sha256": "a74acab765ca31698b03078d5e6c04e2bec5eaf445b00ba4464876e0068d9265"
+    }
+  ],
+  "rounds": [
+    [
+      {
+        "guess": "slate",
+        "feedback": "gxgxx"
+      },
+      {
+        "guess": "crony",
+        "feedback": "xxxyx"
+      },
+      {
+        "guess": "build",
+        "feedback": "xyxxx"
+      },
+      {
+        "guess": "snafu",
+        "feedback": "ggggg"
+      }
+    ],
+    [
+      {
+        "guess": "crane",
+        "feedback": "gyyxg"
+      },
+      {
+        "guess": "pilot",
+        "feedback": "xxxxx"
+      }
+    ]
+  ],
+  "errors": []
+}

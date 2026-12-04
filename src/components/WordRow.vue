@@ -56,7 +56,7 @@ watch(
 </script>
 
 <template>
-    <div class="grid max-w-xs grid-cols-5 gap-1 mx-auto mb-1">
+    <div class="word-row" role="group">
         <letter-box
             v-for="i in 5"
             :key="i"
