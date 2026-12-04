@@ -65,3 +65,7 @@ npm run preview
 ```
 
 GitHub CI uses Node 22, runs the logic tests, builds the game and tests the production preview. It uploads the static web bundle as the wordle-web artifact. Browser tests use a fixed random fixture for reproducible win/loss assertions; the gameplay captures use real randomness.
+
+## Cover artwork
+
+[Project cover artwork and provenance](docs/cover-art/README.md). Gameplay and application screenshots remain separate from the illustrated cover.
